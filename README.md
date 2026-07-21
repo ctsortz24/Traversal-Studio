@@ -1,7 +1,3 @@
-\Traversal Studio
-
-
-
 Traversal Studio is an interactive graph algorithm visualizer built with Python and Tkinter. Users can construct custom graphs, select start and target nodes, and watch graph traversal algorithms execute step-by-step in real time.
 
 
