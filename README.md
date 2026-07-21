@@ -1,4 +1,4 @@
-\# Traversal Studio
+\Traversal Studio
 
 
 
