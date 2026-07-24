@@ -1,18 +1,8 @@
 Traversal Studio is an interactive graph algorithm visualizer built with Python and Tkinter. Users can construct custom graphs, select start and target nodes, and watch graph traversal algorithms execute step-by-step in real time.
 
-
-
 The goal of the project is to provide an educational environment for learning graph theory and algorithm behavior through visualization.
 
-
-
-\---
-
-
-
-\## Features
-
-
+\### Features
 
 \### Graph Editor
 
@@ -24,15 +14,11 @@ The goal of the project is to provide an educational environment for learning gr
 
 \- Clear and rebuild graphs instantly
 
-
-
 \### Search Algorithms
 
 \- Breadth-First Search (BFS)
 
 \- Depth-First Search (DFS)
-
-
 
 \### Interactive Visualization
 
@@ -50,8 +36,6 @@ The goal of the project is to provide an educational environment for learning gr
 
 \- Visited node tracking
 
-
-
 \### Search Results
 
 \- Algorithm used
@@ -67,14 +51,7 @@ The goal of the project is to provide an educational environment for learning gr
 \- Order of visited nodes
 
 
-
-\---
-
-
-
 \## Technologies
-
-
 
 \- Python
 
@@ -83,14 +60,7 @@ The goal of the project is to provide an educational environment for learning gr
 \- NetworkX
 
 
-
-\---
-
-
-
 \## Project Structure
-
-
 
 ```
 
@@ -112,23 +82,15 @@ Traversal Studio/
 
 ```
 
-
-
 \---
-
 
 
 \## Architecture
 
 
-
 \### traversal\_studio.py
 
-
-
 Responsible for
-
-
 
 \- User Interface
 
@@ -144,11 +106,7 @@ Responsible for
 
 \### graph\_model.py
 
-
-
 Responsible for
-
-
 
 \- Graph storage
 
@@ -159,14 +117,9 @@ Responsible for
 \- Neighbor lookup
 
 
-
 \### algorithms.py
 
-
-
 Responsible for
-
-
 
 \- Breadth-First Search
 
@@ -176,25 +129,15 @@ Responsible for
 
 \- Search result generation
 
-
-
 \---
 
-
-
 \## Current Algorithms
-
-
 
 \- Breadth-First Search
 
 \- Depth-First Search
 
-
-
 \---
-
-
 
 \## Planned Features
 
